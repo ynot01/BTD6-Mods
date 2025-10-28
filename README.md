@@ -53,7 +53,7 @@
             An example custom hero, Norman, The Industrial Farmer with full 20 levels.
         </td>
         <td width="10%">
-            <a href="https://github.com/doombubbles/industrial-farmer#readme"><img alt="Info" src="https://github.com/doombubbles/BTD6-Mods/blob/main/info.png?raw=true"></a>
+            <a href="https://github.com/doombubbles/IndustrialFarmer#readme"><img alt="Info" src="https://github.com/doombubbles/BTD6-Mods/blob/main/info.png?raw=true"></a>
         </td>
         <td width="11%">
             <a href="https://github.com/doombubbles/IndustrialFarmer/releases/latest/download/IndustrialFarmer.dll"><img alt="Download" src="https://github.com/doombubbles/BTD6-Mods/blob/main/download_small.png?raw=true"></a>
